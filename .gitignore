@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+
+# Local learning notes (not part of the solution)
+LEARNING.md
+
+# IDE settings
+.idea/

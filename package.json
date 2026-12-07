@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-github-user-activity",
+  "version": "1.0.0",
+  "description": "CLI that fetches a GitHub user's recent activity from the GitHub API and prints it in the terminal",
+  "type": "module",
+  "main": "src/github-activity.js",
+  "bin": {
+    "github-activity": "./src/github-activity.js"
+  },
+  "scripts": {
+    "start": "node src/github-activity.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}

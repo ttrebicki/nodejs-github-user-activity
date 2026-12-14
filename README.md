@@ -29,6 +29,8 @@ github-activity kamranahmedse
 # - ...
 ```
 
+> **Note:** GitHub's Events API no longer includes the list of commits (or their count) in `PushEvent`, so this app prints `Pushed to <branch> in <repo>` instead of `Pushed 3 commits to <repo>`.
+
 ## Requirements
 
 - [Node.js](https://nodejs.org/) **18 or newer** (ES modules, built-in `fetch`).

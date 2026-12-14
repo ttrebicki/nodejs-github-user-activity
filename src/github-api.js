@@ -45,7 +45,10 @@ async function readJson(res, username) {
     if (error instanceof SyntaxError) {
       throw new UserError(messages.invalidJson(username), { cause: error });
     }
-    throw networkError(error, username);
+    if (error.name === "TimeoutError" || error.cause) {
+      throw networkError(error, username);
+    }
+    throw error;
   }
 }
 
